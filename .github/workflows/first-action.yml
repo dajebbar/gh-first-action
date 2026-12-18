@@ -1,10 +1,10 @@
-name: Fist workflow
+name: First workflow
 on: workflow_dispatch
 jobs:
   first-job:
-   runs-on: ubuntu-latest
-   steps:
-     - name: Print greetings
-       run: echo "Hello from github actions" > greetings.txt
-     - name: Show greetings
-       run: cat greetings.txt
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greetings
+        run: echo "Hello from github actions" > greetings.txt
+      - name: Show greetings
+        run: cat greetings.txt
